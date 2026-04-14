@@ -1,6 +1,6 @@
 import os
 from google import genai
-from dotenv import load_dote
+from dotenv import load_dotenv
 
 
 def esplora_modelli():
