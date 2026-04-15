@@ -43,6 +43,9 @@ def chat_con_memoria():
 
         # PASSO C: Aggiungiamo la risposta dell'AI alla cronologia, così se la ricorderà al prossimo giro!
         cronologia_chat.append(AIMessage(content=risposta.content))
+        print(f"\n ###############LISTA MESSAGGI#############")
+        for cronologia in cronologia_chat:
+            print(f"{type(cronologia).__name__}:{cronologia.content}")
 
 # Eseguiamo la funzione
 if __name__ == "__main__":
