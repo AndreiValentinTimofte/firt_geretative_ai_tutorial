@@ -1,0 +1,5 @@
+Policy Aziendale di "TechNova Solutions"
+- Orario di lavoro: L'orario flessibile è consentito tra le 08:00 e le 10:00.
+- Ferie: Ogni dipendente ha diritto a 25 giorni di ferie all'anno.
+- Rimborsi: I rimborsi per i pasti in trasferta sono coperti fino a un massimo di 35 euro al giorno. È necessario conservare gli scontrini.
+- IT Support: Per problemi tecnici, contattare helpdesk@technovasolutions.com. Non usare Slack per emergenze informatiche.
